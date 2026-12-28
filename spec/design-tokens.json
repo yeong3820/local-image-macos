@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "family": "LocalAI",
+  "layout": {
+    "minWindowWidth": 1040,
+    "minWindowHeight": 680,
+    "defaultWindowWidth": 1280,
+    "defaultWindowHeight": 820,
+    "sidebarWidth": 260,
+    "inspectorWidth": 320,
+    "topBarHeight": 48,
+    "canvasPadding": 24,
+    "sectionSpacing": 14,
+    "cornerRadius": {
+      "sm": 6,
+      "md": 10,
+      "lg": 14,
+      "pill": 999
+    }
+  },
+  "typography": {
+    "uiFontMac": "SF Pro",
+    "uiFontWin": "Segoe UI Variable",
+    "monoFontMac": "SF Mono",
+    "monoFontWin": "Cascadia Code",
+    "sizes": {
+      "caption": 11,
+      "secondary": 12,
+      "body": 14,
+      "code": 13,
+      "title": 16
+    }
+  },
+  "colors": {
+    "light": {
+      "bgPrimary": "#FFFFFF",
+      "bgSidebar": "#F5F5F7",
+      "bgCanvas": "#ECEEF2",
+      "bgElevated": "#F2F2F7",
+      "bgCodeBlock": "#F6F8FA",
+      "textPrimary": "#1D1D1F",
+      "textSecondary": "#6E6E73",
+      "border": "#E5E5EA",
+      "accent": "#007AFF",
+      "accentSecondary": "#5856D6",
+      "statusActive": "#34C759",
+      "statusLoading": "#FF9500",
+      "statusIdle": "#8E8E93",
+      "danger": "#FF3B30"
+    },
+    "dark": {
+      "bgPrimary": "#1C1C1E",
+      "bgSidebar": "#151517",
+      "bgCanvas": "#111113",
+      "bgElevated": "#2C2C2E",
+      "bgCodeBlock": "#141416",
+      "textPrimary": "#F5F5F7",
+      "textSecondary": "#98989D",
+      "border": "#38383A",
+      "accent": "#0A84FF",
+      "accentSecondary": "#7D7AFF",
+      "statusActive": "#30D158",
+      "statusLoading": "#FF9F0A",
+      "statusIdle": "#636366",
+      "danger": "#FF453A"
+    }
+  }
+}

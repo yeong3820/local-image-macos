@@ -1,0 +1,6 @@
+mflux>=0.23.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+huggingface-hub>=0.26.0
+pillow>=10.4.0
+psutil>=6.0.0

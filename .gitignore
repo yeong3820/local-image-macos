@@ -1,0 +1,48 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode & Swift
+.build/
+dist/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xccheckout
+*.xcscmblueprint
+build/
+
+# Python / venv
+.venv/
+engine/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local image weights, outputs & caches (never commit large weights/images)
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+/models/
+/outputs/
+.cache/
+
+# Local app runtime data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+logs/
+*.log
+.env
